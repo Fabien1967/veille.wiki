@@ -1,1 +1,0 @@
-[logicel ZAP OWASP](https://github.com/zaproxy/zaproxy/)
